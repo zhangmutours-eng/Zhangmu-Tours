@@ -24,12 +24,10 @@
   <link rel="icon" href="logo.png" type="image/png">
 </head>
 <body>
-
-  <!-- ===== NAVIGATION ===== -->
+ <!-- ===== NAVIGATION ===== -->
   <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 lg:h-20">
-        <!-- Logo -->
         <a href="index.html" class="flex items-center gap-3">
           <img src="logo.png" alt="Zhangmu Tours & Travels" class="h-11 lg:h-14 rounded-full shadow-sm">
           <div class="hidden sm:block">
@@ -37,34 +35,38 @@
             <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
           </div>
         </a>
-
-        <!-- Desktop Menu -->
-        <div class="hidden lg:flex items-center gap-8">
+        <div class="hidden lg:flex items-center gap-6">
           <a href="index.html" class="nav-link">Home</a>
           <a href="about.html" class="nav-link">About</a>
           <a href="gallery.html" class="nav-link">Gallery</a>
           <a href="booking.html" class="nav-link">Booking</a>
           <a href="contact.html" class="nav-link">Contact</a>
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stone-200 bg-stone-50 hover:border-emerald-600 hover:bg-emerald-50 text-stone-700 hover:text-emerald-800 text-sm font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
           <a href="booking.html" class="btn-primary text-sm !py-2.5 !px-6">
             <i class="fa-solid fa-calendar-check"></i> Book Now
           </a>
         </div>
-
-        <!-- Mobile Menu Button -->
-        <button id="menuBtn" class="lg:hidden p-2">
-          <i class="fa-solid fa-bars text-2xl text-stone-700"></i>
-        </button>
+        <div class="flex items-center gap-2 lg:hidden">
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-stone-200 bg-stone-50 text-stone-700 text-xs font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
+          <button id="menuBtn" class="p-2">
+            <i class="fa-solid fa-bars text-2xl text-stone-700"></i>
+          </button>
+        </div>
       </div>
     </div>
-
-    <!-- Mobile Menu -->
     <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-stone-100">
       <div class="px-4 py-4 space-y-1">
-        <a href="index.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Home</a>
-        <a href="about.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">About</a>
-        <a href="gallery.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Gallery</a>
-        <a href="booking.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Booking</a>
-        <a href="contact.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Contact</a>
+        <a href="index.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Home</a>
+        <a href="about.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">About</a>
+        <a href="gallery.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Gallery</a>
+        <a href="booking.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Booking</a>
+        <a href="contact.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Contact</a>
         <a href="booking.html" class="block bg-emerald-700 text-white text-center py-3 rounded-full font-semibold mt-3">
           <i class="fa-solid fa-calendar-check mr-1"></i> Book Now
         </a>
