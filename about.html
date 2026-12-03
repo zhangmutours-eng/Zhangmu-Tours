@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Zhangmu Tours & Travels Pvt. Ltd.</title>
+  <meta name="description"
+    content="Learn about Zhangmu Tours & Travels - your trusted jeep transport partner between Zhangmuport and Kathmandu, operated by Pasang Sherpa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="logo.png" alt="Zhangmu Tours & Travels" class="h-11 lg:h-14 rounded-full shadow-sm">
+          <div class="hidden sm:block">
+            <span class="font-bold text-stone-900 leading-tight block text-sm lg:text-base">Zhangmu Tours</span>
+            <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="booking.html" class="nav-link">Booking</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stone-200 bg-stone-50 hover:border-emerald-600 hover:bg-emerald-50 text-stone-700 hover:text-emerald-800 text-sm font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
+          <a href="booking.html" class="btn-primary text-sm !py-2.5 !px-6">
+            <i class="fa-solid fa-calendar-check"></i> Book Now
+          </a>
+        </div>
+        <div class="flex items-center gap-2 lg:hidden">
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-stone-200 bg-stone-50 text-stone-700 text-xs font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
+          <button id="menuBtn" class="p-2">
+            <i class="fa-solid fa-bars text-2xl text-stone-700"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-stone-100">
+      <div class="px-4 py-4 space-y-1">
+        <a href="index.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Home</a>
+        <a href="about.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">About</a>
+        <a href="gallery.html"
+          class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Gallery</a>
+        <a href="booking.html"
+          class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Booking</a>
+        <a href="contact.html"
+          class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Contact</a>
+        <a href="booking.html" class="block bg-emerald-700 text-white text-center py-3 rounded-full font-semibold mt-3">
+          <i class="fa-solid fa-calendar-check mr-1"></i> Book Now
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-stone-900 overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://data.tibettravel.org/assets/images/zhangmu/zhangmu-port-location-map.jpg" alt=""
+        class="w-full h-full object-cover">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-r from-stone-900 via-stone-900/80 to-transparent"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="animate-fade-up">
+        <span class="section-badge mb-4 !bg-emerald-900/50 !text-emerald-300">
+          <i class="fa-solid fa-building mr-1"></i> About Us
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mt-4 mb-4">
+          Our <span class="text-amber-400">Story</span>
+        </h1>
+        <p class="text-stone-300 text-lg max-w-xl">
+          Connecting Zhangmuport and Kathmandu with reliable, safe, and affordable jeep transport.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT CONTENT ===== -->
+  <section class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Image -->
+        <div class="reveal-left">
+          <div class="relative">
+            <img
+              src="https://mysterioustibet.com/wp-content/uploads/Sino-Nepal-Friendship-Bridge-in-Nyalam-County-Shigatse-01-1-788x396.jpg"
+              alt="Mountain road journey" class="rounded-2xl shadow-lg w-full object-cover h-[400px] lg:h-[500px]">
+            <div
+              class="absolute -bottom-6 -right-6 bg-emerald-700 text-white rounded-2xl p-6 shadow-xl hidden sm:block">
+              <p class="text-3xl font-bold" data-count="7" data-suffix="+">7+</p>
+              <p class="text-emerald-100 text-sm">Years of Service</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="reveal-right">
+          <span class="section-badge mb-4">
+            <i class="fa-solid fa-heart mr-1"></i> Who We Are
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-4 mb-6">
+            Trusted Mountain <span class="gradient-text">Transport</span>
+          </h2>
+          <div class="space-y-4 text-stone-600 leading-relaxed">
+            <p>
+              <strong class="text-stone-800">Zhangmu Tours & Travels Pvt. Ltd.</strong> is a professional transport
+              service company specializing in jeep travel between Zhangmuport (China-Nepal border) and Kathmandu, Nepal.
+            </p>
+            <p>
+              Founded and operated by <strong class="text-stone-800">Pasang Sherpa</strong>, our company was built on a
+              simple promise: safe, reliable, and comfortable mountain travel at fair prices. With years of experience
+              navigating the challenging terrain between the border and the capital, we have established ourselves as
+              one of the most trusted transport providers on this route.
+            </p>
+            <p>
+              We operate a fleet of well-maintained 7-seater jeeps, offering both carpooling (shared rides) and
+              chartered (private hire) options to suit every traveler's needs and budget.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-4 mt-8">
+            <a href="booking.html" class="btn-primary">
+              <i class="fa-solid fa-ticket"></i> Book a Ride
+            </a>
+            <a href="contact.html" class="btn-secondary">
+              <i class="fa-solid fa-envelope"></i> Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VALUES ===== -->
+  <section class="py-20 lg:py-28 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="section-badge mb-4">
+          <i class="fa-solid fa-star mr-1"></i> Our Values
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-4">
+          What Drives <span class="gradient-text">Us</span>
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 stagger-children">
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-emerald-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-shield-halved text-2xl text-emerald-700"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Safety First</h3>
+          <p class="text-stone-500 leading-relaxed">
+            Our drivers are experienced professionals who prioritize passenger safety on every trip. All vehicles are
+            regularly serviced and inspected.
+          </p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-amber-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-handshake text-2xl text-amber-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Reliability</h3>
+          <p class="text-stone-500 leading-relaxed">
+            We run our service every single day, rain or shine. When you book with us, you can count on us to be there
+            on time, every time.
+          </p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-rose-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-face-smile text-2xl text-rose-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Customer Care</h3>
+          <p class="text-stone-500 leading-relaxed">
+            From booking to drop-off, we ensure a smooth and friendly experience. Your comfort and satisfaction are our
+            top priority.
+          </p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-violet-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-coins text-2xl text-violet-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Fair Pricing</h3>
+          <p class="text-stone-500 leading-relaxed">
+            We believe quality transport should be accessible. Our pricing is transparent with no hidden charges.
+          </p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-mountain-sun text-2xl text-teal-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Local Expertise</h3>
+          <p class="text-stone-500 leading-relaxed">
+            Born and raised in the region, we know the roads, the weather patterns, and the best routes to get you there
+            safely.
+          </p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-8 reveal">
+          <div class="w-14 h-14 bg-sky-50 rounded-xl flex items-center justify-center mb-5">
+            <i class="fa-solid fa-bolt text-2xl text-sky-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Easy Booking</h3>
+          <p class="text-stone-500 leading-relaxed">
+            Book instantly through our website or WhatsApp. Select your seat, confirm, and you're all set for your
+            journey.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM / OWNER ===== -->
+  <section class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal-left order-2 lg:order-1">
+          <span class="section-badge mb-4">
+            <i class="fa-solid fa-user-tie mr-1"></i> Meet the Founder
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-4 mb-6">
+            Pasang <span class="gradient-text">Sherpa</span>
+          </h2>
+          <div class="space-y-4 text-stone-600 leading-relaxed">
+            <p>
+              With years of experience in mountain transport and a deep understanding of the Zhangmu-Kathmandu corridor,
+              Pasang Sherpa founded Zhangmu Tours & Travels with a clear vision: to make cross-border travel between
+              China and Nepal as safe, comfortable, and affordable as possible.
+            </p>
+            <p>
+              Pasang's personal commitment to every passenger's experience has been the cornerstone of the company's
+              growth and reputation. He personally oversees operations and ensures the highest standards of service
+              quality.
+            </p>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-6">
+            <div class="flex items-center gap-3 text-stone-600">
+              <div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-phone text-emerald-700"></i>
+              </div>
+              <div>
+                <p class="text-xs text-stone-400">Phone</p>
+                <p class="font-semibold text-stone-800">9851254855</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 text-stone-600">
+              <div class="w-10 h-10 bg-green-50 rounded-lg flex items-center justify-center">
+                <i class="fa-brands fa-weixin text-green-600"></i>
+              </div>
+              <div>
+                <p class="text-xs text-stone-400">WeChat</p>
+                <p class="font-semibold text-stone-800">paasang1234</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal-right order-1 lg:order-2">
+          <div class="relative">
+            <img src="images/main-gate-image.jfif" alt="Nepal mountains"
+              class="rounded-2xl shadow-lg w-full object-cover h-[400px]">
+            <div class="absolute inset-0 rounded-2xl bg-gradient-to-t from-stone-900/30 to-transparent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="py-20 bg-gradient-to-r from-emerald-800 to-emerald-700 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1920&q=80" alt=""
+        class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-4xl mx-auto px-4 text-center reveal">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Ready to Travel With Us?</h2>
+      <p class="text-emerald-100 text-lg mb-10">Book your seat today and experience the difference.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="booking.html"
+          class="bg-white text-emerald-800 px-8 py-4 rounded-full font-bold hover:bg-emerald-50 transition flex items-center gap-2">
+          <i class="fa-solid fa-ticket"></i> Book Now
+        </a>
+        <a href="contact.html"
+          class="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-emerald-800 transition flex items-center gap-2">
+          <i class="fa-solid fa-envelope"></i> Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-stone-900 text-stone-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <img src="logo.png" alt="Zhangmu Tours" class="h-12 rounded-full">
+            <div>
+              <span class="font-bold text-white block text-sm">Zhangmu Tours</span>
+              <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed">Trusted jeep transport service between Zhangmuport and Kathmandu.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="index.html" class="hover:text-emerald-400 transition"><i
+                  class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Home</a></li>
+            <li><a href="about.html" class="hover:text-emerald-400 transition"><i
+                  class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>About Us</a></li>
+            <li><a href="gallery.html" class="hover:text-emerald-400 transition"><i
+                  class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Gallery</a></li>
+            <li><a href="booking.html" class="hover:text-emerald-400 transition"><i
+                  class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Booking</a></li>
+            <li><a href="contact.html" class="hover:text-emerald-400 transition"><i
+                  class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Our Routes</h4>
+          <ul class="space-y-3 text-sm">
+            <li><i class="fa-solid fa-route mr-2 text-emerald-600"></i>Zhangmuport → Kathmandu</li>
+            <li><i class="fa-solid fa-route mr-2 text-amber-600"></i>Kathmandu → Zhangmuport</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Contact Us</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-phone text-emerald-500 mt-0.5"></i><a
+                href="tel:9851254855" class="hover:text-white transition">9851254855</a></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-emerald-500 mt-0.5"></i><a
+                href="mailto:zhangmu@gmail.com" class="hover:text-white transition">zhangmu@gmail.com</a></li>
+            <li class="flex items-start gap-3"><i class="fa-brands fa-weixin text-emerald-500 mt-0.5"></i><a
+                href="weixin://" onclick="openWeChatContact(event)" class="hover:text-white transition">WeChat: paasang1234 (9851254855)</a></li>
+            <li class="flex items-start gap-3"><i class="fa-brands fa-whatsapp text-emerald-500 mt-0.5"></i><a
+                href="https://wa.me/9779851254855" target="_blank" class="hover:text-white transition">WhatsApp (9851254855)</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-stone-800">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-stone-500">&copy; 2026 Zhangmu Tours & Travels Pvt. Ltd. All rights reserved.</p>
+        <p class="text-xs text-stone-500">Operated by Pasang Sherpa</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & WeChat Buttons -->
+  <div class="floating-contact-group">
+    <button type="button" onclick="openWeChatContact(event)" class="wechat-float" title="Chat on WeChat (paasang1234 / 9851254855)" aria-label="Chat on WeChat">
+      <i class="fa-brands fa-weixin text-white text-2xl"></i>
+    </button>
+    <a href="https://wa.me/9779851254855" target="_blank" class="whatsapp-float" title="Chat on WhatsApp (9851254855)" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp text-white text-2xl"></i>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

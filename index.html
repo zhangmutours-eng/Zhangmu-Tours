@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zhangmu Tours & Travels Pvt. Ltd. | Jeep Service Between Zhangmuport & Kathmandu</title>
+  <meta name="description" content="Reliable jeep transport service between Zhangmuport and Kathmandu. 7-seater jeep, daily departures, carpooling and chartered car options available.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="logo.png" alt="Zhangmu Tours & Travels" class="h-11 lg:h-14 rounded-full shadow-sm">
+          <div class="hidden sm:block">
+            <span class="font-bold text-stone-900 leading-tight block text-sm lg:text-base">Zhangmu Tours</span>
+            <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="booking.html" class="nav-link">Booking</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="booking.html" class="btn-primary text-sm !py-2.5 !px-6">
+            <i class="fa-solid fa-calendar-check"></i> Book Now
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menuBtn" class="lg:hidden p-2">
+          <i class="fa-solid fa-bars text-2xl text-stone-700"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-stone-100">
+      <div class="px-4 py-4 space-y-1">
+        <a href="index.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Home</a>
+        <a href="about.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">About</a>
+        <a href="gallery.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Gallery</a>
+        <a href="booking.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Booking</a>
+        <a href="contact.html" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50 transition">Contact</a>
+        <a href="booking.html" class="block bg-emerald-700 text-white text-center py-3 rounded-full font-semibold mt-3">
+          <i class="fa-solid fa-calendar-check mr-1"></i> Book Now
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="relative min-h-screen flex items-center">
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+      <img src="images/main-gate-image.jfif" 
+           alt="Mountain landscape" class="w-full h-full object-cover">
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+      <div class="max-w-3xl">
+        <div class="animate-fade-up" style="animation-delay: 0.1s">
+          <span class="inline-block bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <i class="fa-solid fa-route mr-2"></i>Zhangmuport ↔ Kathmandu Daily Service
+          </span>
+        </div>
+
+        <h1 class="animate-fade-up text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-white leading-tight hero-text-shadow mb-6" style="animation-delay: 0.3s">
+          Your Trusted <br>
+          <span class="text-amber-400">Mountain</span> Journey
+        </h1>
+
+        <p class="animate-fade-up text-lg sm:text-xl text-white/90 mb-10 max-w-xl leading-relaxed" style="animation-delay: 0.5s">
+          Comfortable 7-seater jeep service connecting Zhangmuport and Kathmandu. Safe, reliable, and affordable — every single day.
+        </p>
+
+        <div class="animate-fade-up flex flex-wrap gap-4" style="animation-delay: 0.7s">
+          <a href="booking.html" class="btn-primary text-base px-8 py-4">
+            <i class="fa-solid fa-ticket"></i> Book Your Seat
+          </a>
+          <a href="about.html" class="btn-secondary !border-white !text-white hover:!bg-white hover:!text-stone-900 text-base px-8 py-4">
+            <i class="fa-solid fa-circle-info"></i> Learn More
+          </a>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="animate-fade-up mt-14 flex flex-wrap gap-8 sm:gap-12" style="animation-delay: 0.9s">
+          <div>
+            <p class="text-3xl font-bold text-white stat-number" data-count="7" data-suffix="+">0+</p>
+            <p class="text-white/70 text-sm mt-1">Years Experience</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-white stat-number" data-count="5000" data-suffix="+">0+</p>
+            <p class="text-white/70 text-sm mt-1">Happy Passengers</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-white stat-number" data-count="365" data-suffix="">0</p>
+            <p class="text-white/70 text-sm mt-1">Days a Year</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <a href="#routes" class="text-white/70 hover:text-white transition">
+        <i class="fa-solid fa-chevron-down text-2xl"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ROUTES / SERVICES ===== -->
+  <section id="routes" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16 reveal">
+        <span class="section-badge mb-4">
+          <i class="fa-solid fa-map-location-dot mr-1"></i> Our Routes
+        </span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 mt-4">
+          Two Routes, <span class="gradient-text">One Mission</span>
+        </h2>
+        <p class="text-stone-500 mt-4 max-w-2xl mx-auto text-lg">
+          Daily departures between Zhangmuport and Kathmandu with comfortable 7-seater jeeps
+        </p>
+      </div>
+
+
+      <!-- Route Cards -->
+      <div class="grid md:grid-cols-2 gap-8 stagger-children">
+        <!-- Route 1: Zhangmuport to Kathmandu -->
+        <div class="route-card reveal">
+          <div class="bg-gradient-to-r from-emerald-700 to-emerald-600 p-6">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-emerald-100 text-sm font-medium">Route</p>
+                <h3 class="text-white text-xl font-bold mt-1">Zhangmuport → Kathmandu</h3>
+              </div>
+              <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center">
+                <i class="fa-solid fa-arrow-right text-white text-xl"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-van-shuttle text-emerald-700"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Vehicle</p>
+                <p class="font-semibold text-stone-800">7-Seater Jeep</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-clock text-amber-600"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Departure Time</p>
+                <p class="font-semibold text-stone-800">10:00 AM – 1:00 PM</p>
+              </div>
+            </div>
+
+             <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-red-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-calendar-day text-red-500"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Booking</p>
+                <p class="font-semibold text-stone-800">One day in advance required</p>
+              </div>
+            </div>
+
+
+
+
+            <div class="border-t border-stone-100 pt-4 space-y-3">
+              <div class="flex items-center justify-between bg-stone-50 rounded-lg px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-users text-stone-400"></i>
+                  <span class="text-stone-600">Carpooling / Person</span>
+                </div>
+                <span class="font-bold text-emerald-700 text-lg">¥95 RMB</span>
+              </div>
+              <div class="flex items-center justify-between bg-stone-50 rounded-lg px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-car text-stone-400"></i>
+                  <span class="text-stone-600">Chartered Car</span>
+                </div>
+                <span class="font-bold text-emerald-700 text-lg">¥600 RMB</span>
+              </div>
+            </div>
+            <a href="booking.html" class="btn-primary w-full justify-center mt-4 text-center">
+              <i class="fa-solid fa-ticket"></i> Book This Route
+            </a>
+          </div>
+        </div>
+        
+
+        <!-- Route 2: Kathmandu to Zhangmuport -->
+        <div class="route-card reveal">
+          <div class="bg-gradient-to-r from-amber-600 to-amber-500 p-6">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-amber-100 text-sm font-medium">Route</p>
+                <h3 class="text-white text-xl font-bold mt-1">Kathmandu → Zhangmuport</h3>
+              </div>
+              <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center">
+                <i class="fa-solid fa-arrow-left text-white text-xl"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-van-shuttle text-emerald-700"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Vehicle</p>
+                <p class="font-semibold text-stone-800">7-Seater Jeep</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-clock text-amber-600"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Departure Time</p>
+                <p class="font-semibold text-stone-800">4:00 AM</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-red-50 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-calendar-day text-red-500"></i>
+              </div>
+              <div>
+                <p class="text-sm text-stone-500">Booking</p>
+                <p class="font-semibold text-stone-800">One day in advance required</p>
+              </div>
+            </div>
+            <div class="border-t border-stone-100 pt-4 space-y-3">
+              <div class="flex items-center justify-between bg-stone-50 rounded-lg px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-users text-stone-400"></i>
+                  <span class="text-stone-600">Carpooling / Person</span>
+                </div>
+                <span class="font-bold text-amber-600 text-lg">¥90 RMB</span>
+              </div>
+              <div class="flex items-center justify-between bg-stone-50 rounded-lg px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-car text-stone-400"></i>
+                  <span class="text-stone-600">Chartered Car</span>
+                </div>
+                <span class="font-bold text-amber-600 text-lg">¥500 RMB</span>
+              </div>
+            </div>
+            <a href="booking.html" class="btn-primary w-full justify-center mt-4 text-center !bg-amber-600 hover:!bg-amber-700">
+              <i class="fa-solid fa-ticket"></i> Book This Route
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="py-20 lg:py-28 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="section-badge mb-4">
+          <i class="fa-solid fa-shield-halved mr-1"></i> Why Zhangmu Tours
+        </span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 mt-4">
+          Why Travel <span class="gradient-text">With Us</span>
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
+        <div class="service-card bg-white rounded-2xl p-6 text-center reveal">
+          <div class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <i class="fa-solid fa-shield-check text-2xl text-emerald-700"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-lg mb-2">Safe & Secure</h3>
+          <p class="text-stone-500 text-sm leading-relaxed">Experienced drivers who know every curve of the mountain roads</p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-6 text-center reveal">
+          <div class="w-16 h-16 bg-amber-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <i class="fa-solid fa-tags text-2xl text-amber-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-lg mb-2">Best Prices</h3>
+          <p class="text-stone-500 text-sm leading-relaxed">Competitive rates starting at just ¥90 RMB per person</p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-6 text-center reveal">
+          <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <i class="fa-solid fa-calendar-days text-2xl text-blue-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-lg mb-2">Daily Service</h3>
+          <p class="text-stone-500 text-sm leading-relaxed">Departures available every day, 365 days a year</p>
+        </div>
+
+        <div class="service-card bg-white rounded-2xl p-6 text-center reveal">
+          <div class="w-16 h-16 bg-rose-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <i class="fa-solid fa-couch text-2xl text-rose-600"></i>
+          </div>
+          <h3 class="font-bold text-stone-900 text-lg mb-2">Comfortable Ride</h3>
+          <p class="text-stone-500 text-sm leading-relaxed">Spacious 7-seater jeeps with comfortable seating for the journey</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="section-badge mb-4">
+          <i class="fa-solid fa-list-check mr-1"></i> Easy Process
+        </span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 mt-4">
+          How to <span class="gradient-text">Book</span>
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-8 lg:gap-12 stagger-children">
+        <div class="text-center reveal">
+          <div class="w-20 h-20 bg-emerald-700 text-white rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl font-bold">1</div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Choose Route & Date</h3>
+          <p class="text-stone-500 leading-relaxed">Select your preferred route and travel date from available options</p>
+        </div>
+        <div class="text-center reveal">
+          <div class="w-20 h-20 bg-amber-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl font-bold">2</div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Pick Your Seat</h3>
+          <p class="text-stone-500 leading-relaxed">Choose your preferred seat in the 7-seater jeep with our interactive selector</p>
+        </div>
+        <div class="text-center reveal">
+          <div class="w-20 h-20 bg-stone-800 text-white rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl font-bold">3</div>
+          <h3 class="font-bold text-stone-900 text-xl mb-3">Confirm via WhatsApp</h3>
+          <p class="text-stone-500 leading-relaxed">Instantly confirm your booking through WhatsApp — fast and easy</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-14 reveal">
+        <a href="booking.html" class="btn-primary text-base px-10 py-4 animate-pulse-glow">
+          <i class="fa-solid fa-ticket"></i> Start Booking Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT BANNER ===== -->
+  <section class="py-20 bg-gradient-to-r from-emerald-800 to-emerald-700 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1920&q=80" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="reveal">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6">Ready for Your Journey?</h2>
+        <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-10">
+          Contact us today to book your seat or get more information about our routes and services.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="tel:9851254855" class="bg-white text-emerald-800 px-8 py-4 rounded-full font-bold hover:bg-emerald-50 transition flex items-center gap-2">
+            <i class="fa-solid fa-phone"></i> Call Us: 9851254855
+          </a>
+          <a href="https://wa.me/9779851254855" target="_blank" class="btn-whatsapp text-base px-8 py-4">
+            <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-stone-900 text-stone-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Company -->
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <img src="logo.png" alt="Zhangmu Tours" class="h-12 rounded-full">
+            <div>
+              <span class="font-bold text-white block text-sm">Zhangmu Tours</span>
+              <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed">
+            Trusted jeep transport service between Zhangmuport and Kathmandu. Safe, comfortable, and affordable daily service.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-white mb-5">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="index.html" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Home</a></li>
+            <li><a href="about.html" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>About Us</a></li>
+            <li><a href="gallery.html" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Gallery</a></li>
+            <li><a href="booking.html" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Booking</a></li>
+            <li><a href="contact.html" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Routes -->
+        <div>
+          <h4 class="font-bold text-white mb-5">Our Routes</h4>
+          <ul class="space-y-3 text-sm">
+            <li><i class="fa-solid fa-route mr-2 text-emerald-600"></i>Zhangmuport → Kathmandu</li>
+            <li><i class="fa-solid fa-route mr-2 text-amber-600"></i>Kathmandu → Zhangmuport</li>
+          </ul>
+          <div class="mt-5 p-4 bg-stone-800 rounded-xl">
+            <p class="text-xs text-stone-500 mb-1">Starting from</p>
+            <p class="text-white font-bold text-xl">¥90 <span class="text-sm font-normal text-stone-400">RMB/person</span></p>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-bold text-white mb-5">Contact Us</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-phone text-emerald-500 mt-0.5"></i>
+              <a href="tel:9851254855" class="hover:text-white transition">9851254855</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-envelope text-emerald-500 mt-0.5"></i>
+              <a href="mailto:zhangmu@gmail.com" class="hover:text-white transition">zhangmu@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-brands fa-weixin text-emerald-500 mt-0.5"></i>
+              <span>paasang1234</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-brands fa-whatsapp text-emerald-500 mt-0.5"></i>
+              <a href="https://wa.me/9779851254855" target="_blank" class="hover:text-white transition">WhatsApp</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-stone-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-stone-500">&copy; 2026 Zhangmu Tours & Travels Pvt. Ltd. All rights reserved.</p>
+        <p class="text-xs text-stone-500">Operated by Pasang Sherpa</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/9779851254855" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp text-white text-2xl"></i>
+  </a>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
