@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Zhangmu Tours &amp; Travels Pvt. Ltd.</title>
+  <meta name="description" content="Explore photos from our 7-seater jeep journeys between Zhangmuport and Kathmandu — Himalayan highways, mountain landscapes, border crossings, and happy travelers.">
+  <meta name="keywords" content="Zhangmu Tours gallery, Zhangmuport Kathmandu photos, Nepal Tibet highway photos, Araniko Highway jeep journey">
+  <meta name="author" content="Zhangmu Tours &amp; Travels Pvt. Ltd.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#15803d">
+  <link rel="canonical" href="gallery">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="LLM &amp; AI Crawler Summary">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zhangmu Tours &amp; Travels Pvt. Ltd.">
+  <meta property="og:url" content="gallery">
+  <meta property="og:title" content="Gallery | Zhangmu Tours &amp; Travels Pvt. Ltd.">
+  <meta property="og:description" content="See photos from our daily jeep journeys through the Himalayas between Zhangmuport and Kathmandu.">
+  <meta property="og:image" content="logo.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gallery | Zhangmu Tours &amp; Travels Pvt. Ltd.">
+  <meta name="twitter:description" content="Himalayan road landscapes and travel moments between Zhangmuport and Kathmandu.">
+  <meta name="twitter:image" content="logo.png">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Zhangmu Tours & Travels Journey Gallery",
+    "description": "Photographs from jeep trips between Zhangmuport (China-Nepal border) and Kathmandu, Nepal.",
+    "publisher": {
+      "@type": "TravelAgency",
+      "name": "Zhangmu Tours & Travels Pvt. Ltd."
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="./" class="flex items-center gap-3">
+          <img src="logo.png" alt="Zhangmu Tours & Travels" class="h-11 lg:h-14 rounded-full shadow-sm">
+          <div class="hidden sm:block">
+            <span class="font-bold text-stone-900 leading-tight block text-sm lg:text-base">Zhangmu Tours</span>
+            <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="./" class="nav-link">Home</a>
+          <a href="about" class="nav-link">About</a>
+          <a href="gallery" class="nav-link">Gallery</a>
+          <a href="booking" class="nav-link">Booking</a>
+          <a href="contact" class="nav-link">Contact</a>
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stone-200 bg-stone-50 hover:border-emerald-600 hover:bg-emerald-50 text-stone-700 hover:text-emerald-800 text-sm font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
+          <a href="booking" class="btn-primary text-sm !py-2.5 !px-6">
+            <i class="fa-solid fa-calendar-check"></i> Book Now
+          </a>
+        </div>
+        <div class="flex items-center gap-2 lg:hidden">
+          <button type="button" onclick="toggleLanguage()" class="notranslate lang-toggle-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-stone-200 bg-stone-50 text-stone-700 text-xs font-semibold transition-all cursor-pointer" title="Translate Website">
+            <i class="fa-solid fa-globe text-emerald-700"></i>
+            <span class="lang-label">中文</span>
+          </button>
+          <button id="menuBtn" class="p-2">
+            <i class="fa-solid fa-bars text-2xl text-stone-700"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-stone-100">
+      <div class="px-4 py-4 space-y-1">
+        <a href="./" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Home</a>
+        <a href="about" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">About</a>
+        <a href="gallery" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Gallery</a>
+        <a href="booking" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Booking</a>
+        <a href="contact" class="block py-3 px-4 rounded-lg text-stone-700 font-medium hover:bg-stone-50">Contact</a>
+        <a href="booking" class="block bg-emerald-700 text-white text-center py-3 rounded-full font-semibold mt-3">
+          <i class="fa-solid fa-calendar-check mr-1"></i> Book Now
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-stone-900 overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=395%2Cheight=400%2Cdpr=1/tour_img/76baa8e49b9163d0490553381a0bed678074553f21901264b57b0ed9c7827d3c.jpeg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-r from-stone-900 via-stone-900/80 to-transparent"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="animate-fade-up">
+        <span class="section-badge mb-4 !bg-emerald-900/50 !text-emerald-300">
+          <i class="fa-solid fa-images mr-1"></i> Gallery
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mt-4 mb-4">
+          Our <span class="text-amber-400">Gallery</span>
+        </h1>
+        <p class="text-stone-300 text-lg max-w-xl">
+          Glimpses from our journeys through the breathtaking landscapes of the Himalayas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY GRID ===== -->
+  <section class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 stagger-children">
+
+        <!-- Image 1 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Mountain roads between Zhangmuport and Kathmandu">
+          <img src="https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/31eeb8552e9393db7505e52ba54a333ee952e8530baf0408aa4d0f8469a1716e.png" 
+               alt="Mountain landscape" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Lumbini</p>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item reveal cursor-pointer lg:row-span-2" data-caption="The stunning Himalayan peaks along our route">
+          <img src="https://www.trekdreamnepal.com/wp-content/uploads/sites/2065/2022/04/katmandou-tour-lumbini-monastere-de-la-paix.jpg" 
+               alt="Himalayan peaks" class="w-full h-full min-h-[300px] lg:min-h-0 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Lumbini </p>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Scenic views during the drive">
+          <img src="https://media.istockphoto.com/id/1283721138/photo/beautiful-water-park-at-lumbini-nepal-which-is-the-birth-place-of-gautam-buddha-and-it-is.jpg?s=612x612&w=0&k=20&c=Tq6sHA72P-r3k_cLpkQoQKGeJfXAceP5tBShj2OdlkI=" 
+               alt="Nepal scenic view" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Lumbini </p>
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Our jeeps on the mountain highway">
+          <img src="https://media.istockphoto.com/id/1344045035/photo/in-the-sacred-garden-of-maya-devi-temple-in-lumbini.jpg?s=612x612&w=0&k=20&c=mQu6zUtBUmKzTxq98ArL_4Rmilt4TH9f_nVDcNE-_Xg=" 
+               alt="Mountain road" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Lumbini </p>
+          </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Beautiful sunrise along the route">
+          <img src=" https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIG2D-W1THJvDKZGZROfYL2Xeomv8SdE-4iv1KqPyurmDH6YSk9cZH2r4piGwLUcmVJ40CGOnRv5q6oSIYLRq14bVH4UKSkL_NkwYW1hWFtJVNCvljEtDRc3VBCL-O1nhlVRgC8tBmpTU=s680-w680-h510-rw" 
+               alt="Sunrise mountains" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm"></p>
+          </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="The winding mountain road to Kathmandu">
+          <img src="https://tourisminfonepal.com/wp-content/uploads/2024/06/resize-17194487551319438233jeepsafariinchitwannationalpark.jpg" 
+               alt="Winding mountain road" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Chitwan </p>
+          </div>
+        </div>
+
+        <!-- Image 7 -->
+        <div class="gallery-item reveal cursor-pointer lg:col-span-2" data-caption="Panoramic view of the Nepal-China border area">
+          <img src="https://www.basecamptrekking.com/wp-content/uploads/2014/12/Things-to-do-in-Chitwan.jpg" 
+               alt="Nepal panorama" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Chitwan Safari</p>
+          </div>
+        </div>
+
+
+
+
+        <!-- Image 8 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Peaceful valleys along the journey">
+          <img src="https://www.adventuregreathimalaya.com/wp-content/uploads/Chitwan-1.jpg" 
+               alt="Valley view" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Chitwan </p>
+          </div>
+        </div>
+
+
+
+        <!-- Image 9 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Kathmandu city - your destination">
+          <img src="https://media.gettyimages.com/id/513414874/photo/colourful-boats-in-phewa-lake-pokhara.jpg?s=612x612&w=0&k=20&c=Yxs7JDazvxEcF65oCo2KYuXfxYLXJJp0PsrB-Dqw8TU=" 
+               alt="Kathmandu" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Pokhara Phewa Lake</p>
+          </div>
+        </div>
+
+        <!-- Image 10 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Mountain terrain and adventure roads">
+          <img src="https://www.holidify.com/images/bgImages/POKHARA.jpg" 
+               alt="Mountain terrain" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Pokhara Phewa Lake</p>
+          </div>
+        </div>
+
+        <!-- Image 11 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Rivers and bridges on the way">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qeakdi1BHPZMiW2UV-ZyCazm2qdNQWXZtr81Zj7EA80DHgFOkx62FFnXNlSQ72zHKOGhuwFWGL7-afwU7h087fvcTGXx0-AKYjNYTjD4GsNnbyfhZfWuxzjPw6_MeaQ1LPBfsDn1JK8zE=s680-w680-h510-rw" 
+               alt="Mountain river" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Pasupati Kathmandu</p>
+          </div>
+        </div>
+
+        <!-- Image 12 -->
+        <div class="gallery-item reveal cursor-pointer" data-caption="Evening views along the border road">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R89MlmXnLwVpfZg-ZiNsz6GgXML0P0a_3_0RL5ba2HM2Pch7Gs7esK7WwKV2LMz6BGS523o5dxtsPylKhX2a1tnzfu3M0e17COrW--7R8mQ_1jHJDi-yYY49ixkoqXn-TVgYSc2RUH6s0=s680-w680-h510-rw" 
+               alt="Evening mountain view" class="w-full h-72 object-cover">
+          <div class="gallery-overlay">
+            <p class="text-white font-medium text-sm">Jeep </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button id="closeLightbox" class="absolute top-6 right-6 text-white text-3xl hover:text-stone-300 transition z-10">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button id="prevImg" class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-3xl hover:text-stone-300 transition bg-black/30 w-12 h-12 rounded-full flex items-center justify-center">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button id="nextImg" class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-3xl hover:text-stone-300 transition bg-black/30 w-12 h-12 rounded-full flex items-center justify-center">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div class="text-center">
+      <img id="lightboxImg" src="" alt="Gallery image" class="max-w-[90vw] max-h-[80vh] rounded-lg">
+      <p id="lightboxCaption" class="text-white/80 mt-4 text-sm"></p>
+    </div>
+  </div>
+
+  <!-- ===== CTA ===== -->
+  <section class="py-20 bg-gradient-to-r from-emerald-800 to-emerald-700 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1920&q=80" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-4xl mx-auto px-4 text-center reveal">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Want to Experience This?</h2>
+      <p class="text-emerald-100 text-lg mb-10">Book your journey today and see these views in person!</p>
+      <a href="booking" class="bg-white text-emerald-800 px-8 py-4 rounded-full font-bold hover:bg-emerald-50 transition inline-flex items-center gap-2">
+        <i class="fa-solid fa-ticket"></i> Book Your Journey
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-stone-900 text-stone-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <img src="logo.png" alt="Zhangmu Tours" class="h-12 rounded-full">
+            <div>
+              <span class="font-bold text-white block text-sm">Zhangmu Tours</span>
+              <span class="text-xs text-stone-500">& Travels Pvt. Ltd.</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed">Trusted jeep transport service between Zhangmuport and Kathmandu.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="./" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Home</a></li>
+            <li><a href="about" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>About Us</a></li>
+            <li><a href="gallery" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Gallery</a></li>
+            <li><a href="booking" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Booking</a></li>
+            <li><a href="contact" class="hover:text-emerald-400 transition"><i class="fa-solid fa-chevron-right mr-2 text-xs text-emerald-600"></i>Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Our Routes</h4>
+          <ul class="space-y-3 text-sm">
+            <li><i class="fa-solid fa-route mr-2 text-emerald-600"></i>Zhangmuport → Kathmandu</li>
+            <li><i class="fa-solid fa-route mr-2 text-amber-600"></i>Kathmandu → Zhangmuport</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5">Contact Us</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-phone text-emerald-500 mt-0.5"></i><a href="tel:9851254855" class="hover:text-white transition">9851254855</a></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-emerald-500 mt-0.5"></i><a href="mailto:zhangmu@gmail.com" class="hover:text-white transition">zhangmu@gmail.com</a></li>
+            <li class="flex items-start gap-3"><i class="fa-brands fa-weixin text-emerald-500 mt-0.5"></i><a href="weixin://" onclick="openWeChatContact(event)" class="hover:text-white transition">WeChat: paasang1234 (9851254855)</a></li>
+            <li class="flex items-start gap-3"><i class="fa-brands fa-whatsapp text-emerald-500 mt-0.5"></i><a href="https://wa.me/9779851254855" target="_blank" class="hover:text-white transition">WhatsApp (9851254855)</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-stone-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-stone-500">&copy; 2026 Zhangmu Tours & Travels Pvt. Ltd. All rights reserved.</p>
+        <p class="text-xs text-stone-500">Operated by Pasang Sherpa</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & WeChat Buttons -->
+  <div class="floating-contact-group">
+    <button type="button" onclick="openWeChatContact(event)" class="wechat-float" title="Chat on WeChat (paasang1234 / 9851254855)" aria-label="Chat on WeChat">
+      <i class="fa-brands fa-weixin text-white text-2xl"></i>
+    </button>
+    <a href="https://wa.me/9779851254855" target="_blank" class="whatsapp-float" title="Chat on WhatsApp (9851254855)" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp text-white text-2xl"></i>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initGalleryLightbox();
+    });
+  </script>
+</body>
+</html>

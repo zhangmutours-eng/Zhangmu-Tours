@@ -1,0 +1,35 @@
+# Zhangmu Tours & Travels Pvt. Ltd.
+
+> Trusted daily 7-seater jeep & cross-border transport service between Zhangmuport (China-Nepal border) and Kathmandu (Thamel), Nepal. Operated by Pasang Sherpa.
+
+## Company Overview
+- **Business Name:** Zhangmu Tours & Travels Pvt. Ltd.
+- **Operator / Founder:** Pasang Sherpa
+- **Operating Hours:** Daily, 4:00 AM – 6:00 PM (365 days a year)
+- **Phone / WhatsApp:** +977-9851254855 (`9851254855`)
+- **WeChat:** ID `paasang1234` / Number `9851254855`
+- **Email:** zhangmu@gmail.com
+- **Payment Methods:** WeChat Pay, Alipay, Cash
+
+## Routes, Schedule & Pricing
+### 1. Zhangmuport → Kathmandu
+- **Vehicle:** 7-Seater Jeep
+- **Departure Time:** 10:00 AM – 1:00 PM daily
+- **Advance Booking:** One day in advance required
+- **Carpooling (Shared Seat):** ¥95 RMB per person
+- **Chartered Private Jeep:** ¥600 RMB
+
+### 2. Kathmandu (Thamel) → Zhangmuport
+- **Vehicle:** 7-Seater Jeep
+- **Departure Time:** 4:00 AM daily
+- **Advance Booking:** One day in advance required
+- **Carpooling (Shared Seat):** ¥90 RMB per person
+- **Chartered Private Jeep:** ¥500 RMB
+- **Additional Nepal Connections:** Pokhara, Chitwan, Lumbini, Everest Base Camp
+
+## Website Pages
+- [Home](/) — Overview, daily routes, pricing, service highlights, and official WeChat QR posters
+- [About](/about) — Company story, mission, border transport expertise, and founder Pasang Sherpa
+- [Gallery](/gallery) — Photos from Zhangmuport–Kathmandu Himalayan jeep journeys
+- [Booking](/booking) — Interactive 7-seater jeep seat selection and instant WhatsApp/WeChat booking
+- [Contact](/contact) — Direct contact form (WhatsApp & WeChat), phone, email, hours, and route map

@@ -1,0 +1,84 @@
+# robots.txt - Zhangmu Tours & Travels Pvt. Ltd.
+# Allow all search engines, humans, and AI crawlers to index public pages and media.
+
+User-agent: *
+Allow: /
+Disallow: /Document/
+
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+Disallow: /Document/
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /Document/
+
+User-agent: Applebot
+Allow: /
+Disallow: /Document/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /Document/
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /Document/
+
+User-agent: YandexBot
+Allow: /
+Disallow: /Document/
+
+# AI & LLM Crawlers
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Replace YOUR-DOMAIN with your live GitHub Pages or custom domain URL:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: /sitemap.xml

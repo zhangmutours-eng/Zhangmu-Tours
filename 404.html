@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Zhangmu Tours & Travels Pvt. Ltd.</title>
+  <meta name="robots" content="noindex, follow">
+  <script>
+    (function () {
+      var loc = window.location;
+      var path = loc.pathname || '/';
+      var trimmed = path.replace(/\/+$/, '');
+      var parts = trimmed.split('/').filter(Boolean);
+      var last = parts.length ? parts[parts.length - 1].toLowerCase().replace(/\.html?$/i, '') : '';
+
+      var routes = {
+        about: 'about',
+        booking: 'booking',
+        contact: 'contact',
+        gallery: 'gallery',
+        gallary: 'gallery',
+        home: ''
+      };
+
+      if (Object.prototype.hasOwnProperty.call(routes, last)) {
+        var mapped = routes[last];
+        var baseParts = parts.slice(0, -1);
+        var nextPath = '/' + (mapped ? baseParts.concat(mapped).join('/') : baseParts.join('/') + (baseParts.length ? '/' : ''));
+        if (nextPath !== path) {
+          loc.replace(nextPath + loc.search + loc.hash);
+          return;
+        }
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex items-center justify-center p-6" style="font-family: 'Inter', system-ui, sans-serif;">
+  <div class="max-w-md w-full bg-white rounded-2xl shadow-lg border border-stone-200 p-8 text-center">
+    <div class="w-16 h-16 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto mb-5 text-2xl font-extrabold">
+      404
+    </div>
+    <h1 class="text-2xl font-extrabold text-stone-900 mb-2">Page Not Found</h1>
+    <p class="text-stone-500 text-sm mb-6">
+      The page you are looking for doesn't exist or has moved. Choose one of our pages below:
+    </p>
+    <div class="flex flex-wrap justify-center gap-2.5 text-sm font-semibold">
+      <a href="/" data-route="" class="px-4 py-2.5 rounded-full bg-emerald-700 text-white hover:bg-emerald-800 transition">Home</a>
+      <a href="/about" data-route="about" class="px-4 py-2.5 rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 transition">About</a>
+      <a href="/gallery" data-route="gallery" class="px-4 py-2.5 rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 transition">Gallery</a>
+      <a href="/booking" data-route="booking" class="px-4 py-2.5 rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 transition">Booking</a>
+      <a href="/contact" data-route="contact" class="px-4 py-2.5 rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 transition">Contact</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var host = window.location.hostname || '';
+      var parts = (window.location.pathname || '/').split('/').filter(Boolean);
+      var prefix = '/';
+      if (host.endsWith('.github.io') && parts.length > 0) {
+        prefix = '/' + parts[0] + '/';
+      }
+      document.querySelectorAll('a[data-route]').forEach(function (a) {
+        var r = a.getAttribute('data-route');
+        a.setAttribute('href', prefix + r);
+      });
+    })();
+  </script>
+</body>
+</html>
