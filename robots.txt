@@ -1,0 +1,15 @@
+
+# Allow normal search engines
+User-agent: *
+Allow: /
+
+# Allow ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+# Do not allow model-training crawler
+User-agent: GPTBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://zhangmutours.com.np/sitemap.xml
